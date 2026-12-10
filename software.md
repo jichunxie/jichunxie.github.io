@@ -1,7 +1,7 @@
 # Software
 
 - **B-Lightning**: Using bait genes for marker gene hunting in single-cell data with complex heterogeneity.
-  - [paper](https://academic.oup.com/nar/article/52/9/e46/6668556)
+  - [paper](https://doi.org/10.1093/bib/bbaf033)
   - [Code](https://github.com/yirenshao/B-Lightning)
 
 - **xMINT**: A Multimodal Integration Transformer for Xenium Gene Imputation.
@@ -18,7 +18,7 @@
   -  [Code](https://github.com/jichunxie/DYNATE)
 
 - **DART**: Distance Assisted Recursive Testing
-  - [paper](https://efaidnbmnnnibpcajpcglclefindmkaj/https://www.jmlr.org/papers/volume24/22-1131/22-1131.pdf) 
+  - [paper](https://www.jmlr.org/papers/v24/22-1131.html) 
   - [Code](https://github.com/jichunxie/DART)
 
 - **TEAM**: A multiple testing algorithm on the aggregation tree for flow cytometry analysis.

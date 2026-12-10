@@ -11,24 +11,34 @@ Here is my [CV](./files/CV-JX-2023.pdf).
 ## Trainees
 
 ###  Postdocs
-- [Carson Mosso](https://cmosso.github.io/)
-- [Tuhin Mujumder](https://sites.google.com/view/tuhinmajumderstat/) (co-advise with Cliburn Chan)
 - [Yuxia Xie](https://sites.google.com/view/yuxia-xie/)
 
 ### Ph.D. students
-- Orlando Ferrer (Mathematics)
 - Huiyue Li (Biostatistics)
+- Xiaohui Jiang
+- Maggie Zhang
 
 ### MB students
-- Will Li (ECE)
-- Finn Guo (ECE)
+- Leo Liang
+- Tianning Yang
+- Haochen Wang
+- Weizhao Liu
+
+### Undergraduate students
+- Nicholas Wang (Statistics)
 
 &nbsp;
 
 ## Alumni
 
+### Postdocs
+
+- [Carson Mosso](https://cmosso.github.io/) — Currently at Duke University
+- [Tuhin Majumder](https://sites.google.com/view/tuhinmajumderstat/) — Currently at Wake Forest
+
 ### Ph.D. students
 
+- Orlando Ferrer (Mathematics)
 - Qi Gao - Current postdoc researcher at the University of Michigan
 - Xuechan Li  — Currently at Novartis
 - Jiyuan Fang  — Currently at Eli Lilly
@@ -36,6 +46,6 @@ Here is my [CV](./files/CV-JX-2023.pdf).
  
 ### MB students
 
-Xiaohui Jiang, Yixuan Shao, Jintong Zhao, Xuanyin Zhao, Jilin Tian, Yaoyao Li, Yiren Shao, Aihua Li, Ruqian Cheng, Jenny Zhuo, Xiaodi Qin  
+Will Li, Finn Guo, Yixuan Shao, Jintong Zhao, Xuanyin Zhao, Jilin Tian, Yaoyao Li, Yiren Shao, Aihua Li, Ruqian Cheng, Jenny Zhuo, Xiaodi Qin  
 
 
