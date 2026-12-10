@@ -1,14 +1,14 @@
 # Research
 
 <p class="hero-lead">
-  We develop statistical and AI methods to understand cells: how to represent them, how to read their states from single-cell and spatial data, and how to draw reliable conclusions from those data.
+  We develop statistical and AI methods to understand cells: how to generate them <em>in silico</em>, how to read their states from single-cell and spatial data, and how to draw reliable conclusions from those data.
 </p>
 
 Our lab works across statistics, machine learning, and genomics. Single-cell and spatial technologies now measure millions of cells across tissues, conditions, and diseases. We build models that learn from this scale, and we pair them with methods that keep the results interpretable and statistically sound. Close collaborations in aging, cancer, immunology, and neuroscience shape our research questions, and those projects are where we test our methods.
 
 ## Virtual cells and transcriptomics foundation models
 
-We want to build a computational "virtual cell": a model that learns a general representation of cells from transcriptomic data. Such a model can place cells from different studies and platforms in one shared space. It can generate realistic synthetic cells and support <em>in silico</em> experiments, such as predicting how a cell might respond to a perturbation. A representation is only useful if it keeps real biological information. Careful evaluation is therefore a core part of this work: we measure how uncertainty, reference data, and model assumptions affect the conclusions.
+We build transcriptomics foundation models whose main purpose is generation. Our current focus is foundation-informed, template-conditioned virtual cells. These generated cells improve the accuracy of a wide range of downstream analyses and of out-of-context (OOC) tasks, including but not limited to perturbation prediction. Virtual cells are only useful if they keep real biological signal. Careful evaluation is therefore a core part of this work: we measure how uncertainty, reference data, and model assumptions affect the conclusions.
 
 - **xVERSE**: a transcriptomics-native foundation model for universal cell representation and virtual cell synthesis. *bioRxiv* preprint (2026). [Preprint](https://doi.org/10.64898/2026.04.12.718016)
 - **xMINT**: a multimodal integration transformer that imputes genes in Xenium spatial transcriptomics data. *ICML 2024 Workshop*. [Paper](https://openreview.net/forum?id=hnYLq2lwOv)
@@ -43,6 +43,6 @@ This line of work builds on our earlier research on false discovery rate control
 
 ## Looking ahead
 
-Our next phase connects statistical inference more closely with learned representations of cells, pathways, and genetic variation. We aim to build virtual-cell models that work across studies and platforms and that report their uncertainty. We also want these models to support reliable perturbation predictions. Combined with single-cell and spatial measurements, these tools should help move from a list of associated features to a clear picture of which cells, pathways, and genomic regions carry a signal.
+Our next phase connects statistical inference more closely with generative models of cells, pathways, and genetic variation. We aim to build virtual-cell generators that work across studies and platforms and that report their uncertainty. We also want these models to support reliable perturbation predictions. Combined with single-cell and spatial measurements, these tools should help move from a list of associated features to a clear picture of which cells, pathways, and genomic regions carry a signal.
 
 Our software is listed on the [Software](./software.html) page, and the full list of papers is on the [Publication](./publication.html) page.

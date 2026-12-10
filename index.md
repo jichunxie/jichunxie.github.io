@@ -4,10 +4,10 @@ layout: default
 
 <section class="hero">
   <p class="hero-lead">
-    We build statistical and AI methods to understand cells: how cells are represented, how they respond to perturbation, and how cell states connect to disease.
+    We build statistical and AI methods to understand cells: how to generate realistic virtual cells, how cells respond to perturbation, and how cell states connect to disease.
   </p>
   <p>
-    The Xie Lab at Duke University works where statistics, machine learning, and single-cell biology meet. We are building <strong>virtual-cell models</strong> that learn general representations of cells from transcriptomic data. We also develop <strong>interpretable methods for single-cell and spatial omics</strong> and <strong>statistical tools that make discoveries reliable</strong>. Our collaborators work on aging, cancer, immunology, and neuroscience.
+    The Xie Lab at Duke University works where statistics, machine learning, and single-cell biology meet. We are building <strong>foundation models that generate virtual cells</strong> to make downstream analyses more accurate. We also develop <strong>interpretable methods for single-cell and spatial omics</strong> and <strong>statistical tools that make discoveries reliable</strong>. Our collaborators work on aging, cancer, immunology, and neuroscience.
   </p>
 </section>
 
@@ -19,7 +19,7 @@ layout: default
 
 ### Virtual cells and foundation models
 
-We build transcriptomics-native foundation models that represent cells in a common space. These models can synthesize realistic virtual cells and support <em>in silico</em> perturbation. We also study how genetic variation shapes molecular function.
+We build transcriptomics foundation models for generation. They produce foundation-informed, template-conditioned virtual cells that improve the accuracy of downstream analyses and out-of-context (OOC) tasks, including but not limited to perturbation prediction. We also study how genetic variation shapes molecular function.
 
 **Recent work:** xVERSE (preprint), xMINT, HaploPerturb (preprint)
 
