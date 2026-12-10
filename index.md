@@ -2,20 +2,70 @@
 layout: default
 ---
 
-<div style="display: flex; justify-content: center; gap: 20px;">
-  <img src="./files/lab-photo-2.jpg" style="width: 42%;">
-  <img src="./files/lab_social_2024.PNG" style="width: 55%;">
+<section class="hero">
+  <p class="hero-lead">
+    We build statistical and AI methods to understand cells: how cells are represented, how they respond to perturbation, and how cell states connect to disease.
+  </p>
+  <p>
+    The Xie Lab at Duke University works where statistics, machine learning, and single-cell biology meet. We are building <strong>virtual-cell models</strong> that learn general representations of cells from transcriptomic data. We also develop <strong>interpretable methods for single-cell and spatial omics</strong> and <strong>statistical tools that make discoveries reliable</strong>. Our collaborators work on aging, cancer, immunology, and neuroscience.
+  </p>
+</section>
+
+## What we work on
+
+<div class="cards" markdown="1">
+
+<div class="card" markdown="1">
+
+### Virtual cells and foundation models
+
+We build transcriptomics-native foundation models that represent cells in a common space. These models can synthesize realistic virtual cells and support <em>in silico</em> perturbation. We also study how genetic variation shapes molecular function.
+
+**Recent work:** xVERSE (preprint), xMINT, HaploPerturb (preprint)
+
 </div>
 
+<div class="card" markdown="1">
 
-&nbsp;
+### Single-cell and spatial omics
 
-# News
+We develop methods that turn high-dimensional single-cell and spatial data into biological insight. This includes judging cell clusters, finding feature genes and markers, scoring pathway activity with gene co-expression topology, and detecting senescent cells.
 
-- [Jun. 20, 2024] Two recent publications by current and former lab members:
-  - SifiNet: a robust and accurate method to identify feature gene sets and annotate cells. Available [here](https://academic.oup.com/nar/article/52/9/e46/7655783). This paper develops a new pipeline to use gene co-expression graph topology to directly call feature genes, annotate cells, and study cell type transitions.
-  - DYNATE: Localizing rare-variant association regions via multiple testing embedded in an aggregation tree. Available [here](https://pubmed.ncbi.nlm.nih.gov/38014869/). This paper developes a new hierarchical aggregation method to call genic regions harboring disease-associated rare variants.
-- [Feb. 19, 2024] Congratulations to Yuxia Xie, who have received the 2024 Duke Center for Human Systems Immunology (CHSI) Pilot Award.
-- [Feb. 5, 2024] Congratulations to Jilin and Yaoyao -- both were admitted by multiple Ph.D. programs!
+**Recent work:** xGATE, B-Lightning, SifiNet, CDI, DeepScence
 
+</div>
 
+<div class="card" markdown="1">
+
+### Reliable inference at scale
+
+Structured multiple-testing methods find signals at the right resolution: a rare cell population, a region inside a gene, or a group of related features. They do this while controlling false discoveries.
+
+**Recent work:** DYNATE, DART, TEAM
+
+</div>
+
+</div>
+
+## Recent highlights
+
+- **xGATE**: pathway activity scoring from the topological fingerprints of gene co-expression graphs. *Genome Biology* (2026). [Paper](https://doi.org/10.1186/s13059-026-04341-2)
+- **xVERSE**: a transcriptomics-native foundation model for universal cell representation and virtual cell synthesis. *bioRxiv* preprint (2026). [Preprint](https://doi.org/10.64898/2026.04.12.718016)
+- **HaploPerturb**: low-rank copula construction of haplotype perturbations for sequence-to-function analysis of Alzheimer's disease loci. *arXiv* preprint (2026). [Preprint](https://arxiv.org/abs/2608.05002)
+- **Computational multiomics for cellular senescence**: SenNet Consortium perspective. *Nature Genetics* (2025). [Paper](https://doi.org/10.1038/s41588-025-02314-y)
+- **B-Lightning**: marker gene hunting with bait genes in single-cell data. *Briefings in Bioinformatics* (2025). [Paper](https://doi.org/10.1093/bib/bbaf033)
+
+See the full [publication list](./publication.html) and [software](./software.html).
+
+## Collaborations and centers
+
+Our methods grow out of close work with biomedical teams. These include the NIH SenNet program, through the Duke SCENT Mapping Center (cellular senescence and aging). They also include the Data Analyses and Pathway Modeling core of an NIMH P50 center (neuroscience), the Duke Center for Human Systems Immunology, and the Duke Cancer Institute.
+
+## Join us
+
+We welcome students and postdocs with backgrounds in statistics, computer science, mathematics, or computational biology who want to work on single-cell data and virtual-cell modeling. Please email Jichun Xie with your CV and a short note about your interests.
+
+<div class="photos">
+  <img src="./files/lab-photo-2.jpg" alt="Xie Lab group photo">
+  <img src="./files/lab_social_2024.PNG" alt="Xie Lab social event, 2024">
+</div>
