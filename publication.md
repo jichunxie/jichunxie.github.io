@@ -8,7 +8,7 @@
 
 ## 2026
 
-- Xie, Y; Ferrer, O; and **Xie, J**. Using gene co-expression graph topological fingerprints to enhance pathway activity scoring via xGATE. *Genome Biology* (2026). [doi](https://doi.org/10.1186/s13059-026-04341-2)
+- Xie, Y\*; Ferrer, O\*; and **Xie, J**. Using gene co-expression graph topological fingerprints to enhance pathway activity scoring via xGATE. *Genome Biology* (2026). [doi](https://doi.org/10.1186/s13059-026-04341-2) (\*co-first authors)
 
 - Yang, Y; Pei, J; Yang, J; and **Xie, J**. Finding Non-Redundant Simpson's Paradox in Multidimensional Data. *Proceedings of the VLDB Endowment* (2026): 19(9), 2466–2479. [doi](https://doi.org/10.14778/3819518.3819564)
 

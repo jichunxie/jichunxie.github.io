@@ -17,10 +17,10 @@ I am an Associate Professor (with tenure) of Biostatistics and Bioinformatics an
 - Maggie Zhang (Mathematics)
 
 ### MB students
-- Leo Liang
-- Tianning Yang
-- Haochen Wang
-- Weizhao Liu
+- Leo Liang (Biostatistics)
+- Tianning Yang (Biostatistics)
+- Haochen Wang (Biostatistics)
+- Weizhao Liu (Biostatistics)
 
 ### Undergraduate students
 - Nicholas Wang (Statistics)
